@@ -121,6 +121,6 @@ Thanks to IBM, Coursera, and the Skills Network learning platform for providing 
 
 **Topic:** SpaceX Falcon 9 First Stage Landing Prediction
 
-**Repository:** [Insert your GitHub repository URL]
+**Repository:** [[Insert your GitHub repository URL]](https://github.com/Tharshikan06/IBM-Applied-Data-Science-Capstone/tree/main)
 
 **Author:** C. Tharshikan
